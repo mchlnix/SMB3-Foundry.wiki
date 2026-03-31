@@ -1,6 +1,6 @@
 <img width="800" height="240" alt="level header" src="https://github.com/user-attachments/assets/f5677789-6cdb-484f-9eee-bc97f2d3bf28" />
 
-The header of a [[Level | Level Structure]] is a nine byte long chunk of data holding most of the meta data and configuration of a level.
+The header of a [[Level | Level Structure]] is a nine byte long chunk of data holding most of the meta data and configuration of a level. It is well ordered and has holes, showing the way it likely grew with the game and perhaps once encoded information, that was later removed from the game.
 
 ## What are bits and bytes?
 
