@@ -60,6 +60,8 @@ Byte 0 and 1 of the level header encode an offset to the level header of the jum
 
 Byte 1 and 2 encode an offset for the [[Enemies and Items]] to be used in the jump destination. This enabled, just like with level pointers, that the same level can be used with different sets of enemies and items, depending on where the player jumps into it from. The same applies here, if the offset in the level header is stored as 0xABCD, then the actual offset is 0xCDAB.
 
+Note: For information on how to set Mario's start position in the jump destination, see also the [[Jump Object]].
+
 ## Byte 4 - Start position Y
 
 <img width="800" height="240" alt="start y index" src="https://github.com/user-attachments/assets/d2be3cdd-2d60-4500-9ca8-7e84114a15a3" />
