@@ -2,9 +2,11 @@
 
 <details>
 <summary>Game related</summary>
+
 - [[Level | level structure]]
 - [[Level Objects]]
 - [[Enemies and Items]]
+
 </details>
 
 <details>
