@@ -16,7 +16,7 @@
 <details>
 <summary>General</summary>
 
-- [[0 indexing]]
+- [[What is 0-indexing? |0 indexing]]
 - [[What are bits and bytes? | https://github.com/mchlnix/SMB3-Foundry/wiki/Level-Header#what-are-bits-and-bytes]]
 - [[What is bit masking? | https://github.com/mchlnix/SMB3-Foundry/wiki/Level-Header#what-is-masking]]
 - [[What is bit shifting? | https://github.com/mchlnix/SMB3-Foundry/wiki/Level-Header#what-is-bit-shifting]]
