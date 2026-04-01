@@ -96,10 +96,10 @@ Bit 3 and 4 constitute a number between 0 and 3. It selects one of four [[Palett
 
 The last three bits of byte 5 make up the level object palette number. There are 8 in total to choose from. These can be viewed and edited inside the editor.
 
-## Byte 6 - Jump ends level flag
+## Byte 6 - Pipe ends level flag
 <img width="800" height="240" alt="pipe ends level" src="https://github.com/user-attachments/assets/4d579de9-fc0a-4f85-8d3b-4ba59182950b" />
 
-The first bit of byte 6 decides whether entering a pipe or door, jumps to the jump destination also defined in the header, or if it should end the level outright, sending the player back to the overworld.
+The first bit of byte 6 decides whether entering a pipe, jumps to the jump destination also defined in the header, or if it should end the level outright, sending the player back to the overworld.
 
 This flag is usually set in transition levels, where the player goes into a pipe in the overworld, enters a small level, then exits that level through a pipe again to appear somewhere else in the overworld. See also the [[Pipe Exit Pair]] object for more information.
 
