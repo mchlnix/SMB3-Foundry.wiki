@@ -11,3 +11,5 @@ Now the game could be 4KB in size, but that is still not enough. So the cartridg
 It's like a dictionary. If you try to find a word starting with "K" you only need the pages that have "K"-words on them, the rest is useless. So while the two pages full of "K"-words are visible to you if you open up the book, the rest of the pages, while still there and holding valuable information, are hidden from you.
 
 This idea makes it necessary to put code and data, that will be used together, into the same memory banks, so they are visible to the NES at the same time, without having to switch back and forth all the time. We can see this in the ROM of SMB3, where all levels of the same [[Object Set]] will be in the same memory bank, next to the code that deals with the logic of assembling and updating the [[Level Objects || level object]] of said object set.
+
+The memory banks are also called PRG banks. If you looks at the [[Disassembly]] of SMB3, you can find the code divided into those PRG banks, each of which will be 2KB after being assembled into binary code.
