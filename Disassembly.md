@@ -19,3 +19,5 @@ The code and the level files are in plain text, so any text editor will let you 
 To transform the source code into the binary ROM format needed by the NES, you need a tool called an assembler. There are many different options. The most popular seems to be `nesasm.exe`, with the currently most feature-rich version being [[ClusterM/nesasm| https://github.com/ClusterM/nesasm]].
 
 Running the assembler from your command line, for example like `nesasm.exe -l3 smb3.asm` will produce a ROM file, or show you errors in your code.
+
+See also the [[Links]] page for NES development tutorials, among other links.
