@@ -20,5 +20,9 @@ This also makes it possible to encode the location of a level in only two bytes.
 
 So to calculate the absolute address of a level header inside the ROM, the formula is `INES-Header Size + Object-Set-Specific Offset + Level-Header Offset`. Or as a concrete example for the stock level 1-1: `0x10 + 0x14000 + 0xbb82 = 0x1fb92`, with `0x14000` being the object set offset for the Plains object set and `0xbb82` being the level header offset used in the ROM to reference level 1-1.
 
+## Accessibility of levels
 
+It is a fact of the game that levels that are not accessible through the world map, as a jump destination or as one of the static levels each world has, might as well not exist.
+
+There is no special value denoting the start or end of a level. The game simply interprets whatever data it is pointed to as a level and the only way to know if that actually is data meant to be parsed as a level is for a human to look at the result after the fact (unless the game just crashes).
 
